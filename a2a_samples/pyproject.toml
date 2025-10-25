@@ -1,0 +1,17 @@
+[project]
+name = "a2a-samples"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "a2a-sdk[http-server]>=0.3.9",
+    "asyncclick>=8.3.0.7",
+    "click>=8.3.0",
+    "flask>=3.1.2",
+    "google-adk>=1.17.0",
+    "python-dotenv>=1.1.1",
+    "requests>=2.32.5",
+    "starlette>=0.48.0",
+    "uvicorn>=0.37.0",
+]
